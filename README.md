@@ -12,6 +12,8 @@
 
 See available jobs in: [https://github.com/FidelisClayton/elm-jobs/issues](https://github.com/FidelisClayton/elm-jobs/issues)
 
+You can also [search and filter the jobs from this repository on openings.dev](https://openings.dev/communities/FidelisClayton/elm-jobs). Each result links back to the original issue for current details and application instructions.
+
 ## Motivations and Inspirations
 
 The elm lang slack already has a channel to post Elm jobs and already have some pinned, so, why do I've created this repository?
